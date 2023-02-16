@@ -1,1 +1,1 @@
-https://github.com/muhammetm/github-actions-youtube-dl/blob/main/downloads/1676530360/Microservices%20%E2%80%A2%20Martin%20Fowler%20%E2%80%A2%20YOW!%202016_z8qhToMtYRc.mp4
+https://github.com/muhammetm/github-actions-youtube-dl/raw/main/downloads/1676530360/Microservices%20%E2%80%A2%20Martin%20Fowler%20%E2%80%A2%20YOW!%202016_z8qhToMtYRc.mp4
